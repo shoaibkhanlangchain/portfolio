@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoaib Khan | Cybersecurity Analyst</title>
+    <meta name="description" content="Portfolio of Shoaib Khan, an Aspiring Cybersecurity Analyst & Penetration Tester.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="matrix-bg" id="matrix-bg"></div>
+    <div class="noise-overlay"></div>
+
+    <nav class="navbar">
+        <div class="logo">SK<span class="neon-text">_</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#lab">Lab Experience</a></li>
+            <li><a href="#experience">Experience & Edu</a></li>
+            <li><a href="#certifications">Certs</a></li>
+            <li><a href="#contact" class="btn-outline">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <p class="greeting">>_ Hello, World. I am</p>
+                <h1 class="glitch" data-text="Shoaib Khan">Shoaib Khan</h1>
+                <h2 class="typing-container">
+                    <span id="typed-text"></span><span class="cursor">|</span>
+                </h2>
+                <div class="hero-buttons">
+                    <a href="#lab" class="btn-primary">View Lab Experience</a>
+                    <a href="#contact" class="btn-secondary">Initiate Handshake</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title"><span class="neon-text">01.</span> About_Me</h2>
+                <div class="glass-panel">
+                    <p>Highly motivated and results-driven Software Engineering student (Semester 6) at Iqra University with hands-on expertise in <strong>ethical hacking, penetration testing, and cyber defense.</strong></p>
+                    <p>Self-trained in an active home lab environment running Kali Linux, Metasploitable2, and Wazuh SIEM — executing real-world attack scenarios including network exploitation, SQL injection, password cracking, and MITM attacks.</p>
+                    <p>Currently pursuing CEH certification via NAVTTC. Seeking to transition into a dedicated cybersecurity analyst role, bringing a unique combination of offensive security skills, defensive SIEM knowledge, and software development capability.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title"><span class="neon-text">02.</span> Technical_Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category glass-panel">
+                        <h3><i class="fas fa-skull-crossbones"></i> Offensive Security</h3>
+                        <div class="skill-tags">
+                            <span>Nmap</span><span>Metasploit</span><span>Netcat</span><span>Ettercap</span><span>SSLstrip</span><span>APKTool</span><span>msfvenom</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-panel">
+                        <h3><i class="fas fa-globe"></i> Web App Security</h3>
+                        <div class="skill-tags">
+                            <span>Burp Suite</span><span>SQL Injection</span><span>XSS</span><span>DVWA</span><span>Mutillidae</span><span>OWASP Top 10</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-panel">
+                        <h3><i class="fas fa-key"></i> Password Attacks</h3>
+                        <div class="skill-tags">
+                            <span>John the Ripper</span><span>Hashcat</span><span>MD5 cracking</span><span>rockyou.txt</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-panel">
+                        <h3><i class="fas fa-network-wired"></i> Network Security</h3>
+                        <div class="skill-tags">
+                            <span>Wireshark</span><span>ARP Poisoning</span><span>TCP/IP</span><span>OSI Model</span><span>traceroute</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-panel">
+                        <h3><i class="fas fa-shield-alt"></i> SIEM & Defense</h3>
+                        <div class="skill-tags">
+                            <span>Wazuh</span><span>Ubuntu Server 24.04</span><span>SOC Monitoring</span><span>Log Analysis</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-panel">
+                        <h3><i class="fab fa-android"></i> Android Security</h3>
+                        <div class="skill-tags">
+                            <span>ADB wireless debugging</span><span>APK injection</span><span>Payload generation</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-panel">
+                        <h3><i class="fab fa-linux"></i> Linux & Systems</h3>
+                        <div class="skill-tags">
+                            <span>Kali Linux</span><span>Bash scripting</span><span>Privilege escalation</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-panel">
+                        <h3><i class="fas fa-search"></i> Recon & OSINT</h3>
+                        <div class="skill-tags">
+                            <span>Network mapping</span><span>TTL fingerprinting</span><span>searchsploit</span><span>CVE research</span><span>Shodan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="lab" class="lab section">
+            <div class="container">
+                <h2 class="section-title"><span class="neon-text">03.</span> Practical_Lab_Experience</h2>
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="btn-red"></span><span class="btn-yellow"></span><span class="btn-green"></span>
+                        <span class="terminal-title">root@shoaib-lab:~#</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p class="comment"># Built and maintained a professional-grade home penetration testing lab on MacBook Pro running VMware Fusion.</p>
+                        <p class="comment"># VMs: Kali Linux, Metasploitable2, and Ubuntu Server (Wazuh SIEM).</p>
+                        <br>
+                        <div class="command-block">
+                            <p class="prompt"><span class="user">root@kali</span><span class="colon">:</span><span class="path">~</span># cat completed_attacks.txt</p>
+                            <ul class="attack-list">
+                                <li>> Exploited vsftpd 2.3.4 backdoor vulnerability via Metasploit achieving root shell on Metasploitable2.</li>
+                                <li>> Exploited Bindshell backdoor (port 1524) using Netcat — instant unauthenticated root access.</li>
+                                <li>> Full post-exploitation: dumped /etc/shadow, cracked 6 passwords with John the Ripper and Hashcat.</li>
+                                <li>> Executed SSH privilege escalation using cracked credentials — sudo su to root.</li>
+                                <li>> SQL Injection on DVWA: dumped user database, extracted MD5 hashes, cracked all passwords.</li>
+                                <li>> XSS on DVWA: confirmed JavaScript execution in browser.</li>
+                                <li>> ARP Poisoning MITM using Ettercap on home network — intercepted live traffic.</li>
+                                <li>> Generated Android Meterpreter payload via msfvenom; performed APK injection via APKTool.</li>
+                                <li>> Established ADB wireless debugging connection to Android device remotely from Kali.</li>
+                                <li>> Deployed Wazuh SIEM on Ubuntu Server 24.04 — set up SOC monitoring dashboard.</li>
+                                <li>> Fingerprinted OS using TTL values to identify targets without active scanning.</li>
+                            </ul>
+                        </div>
+                        <br>
+                        <p class="prompt"><span class="user">root@kali</span><span class="colon">:</span><span class="path">~</span># <span class="blink">_</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="timeline-section section">
+            <div class="container">
+                <div class="grid-2">
+                    <div>
+                        <h2 class="section-title"><span class="neon-text">04.</span> Experience</h2>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-panel">
+                                    <h3>Sales Executive (Chat-based)</h3>
+                                    <h4>Avidous Pvt. Ltd. | <span>Jan 2025 – Feb 2025</span></h4>
+                                    <p>Generated international sales leads and delivered customer support through chat-based communication.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-panel">
+                                    <h3>English Ticker Operator</h3>
+                                    <h4>Aaj News | <span>2024</span></h4>
+                                    <p>Published real-time English news tickers. Collaborated to translate and format breaking news under tight deadlines.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-panel">
+                                    <h3>Sales Exec & Inventory Manager</h3>
+                                    <h4>Sufi Bakers & General Store | <span>2020 – 2023</span></h4>
+                                    <p>Managed daily operations, inventory tracking, and financial records for a high-volume retail operation.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-panel">
+                                    <h3>Inventory Manager</h3>
+                                    <h4>Amber Plastics | <span>2017 – 2019</span></h4>
+                                    <p>Supervised factory labor and streamlined inventory processes to reduce waste and improve efficiency.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h2 class="section-title"><span class="neon-text">05.</span> Education</h2>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-panel">
+                                    <h3>BS Software Engineering</h3>
+                                    <h4>Iqra University, Karachi | <span>2022 – 2027</span></h4>
+                                    <p><strong>Current: Semester 6</strong></p>
+                                    <p>Core subjects: Network Security, Operating Systems, Data Structures, Software Engineering.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-panel">
+                                    <h3>Intermediate - General Science</h3>
+                                    <h4><span>2017 – 2019</span></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="certs section">
+            <div class="container">
+                <h2 class="section-title"><span class="neon-text">06.</span> Certifications</h2>
+                <div class="cert-grid">
+                    <div class="cert-card glass-panel in-progress">
+                        <div class="cert-status">In Progress</div>
+                        <h3>Certified Ethical Hacker (CEH)</h3>
+                        <p>NAVTTC</p>
+                    </div>
+                    <div class="cert-card glass-panel ongoing">
+                        <div class="cert-status">Ongoing</div>
+                        <h3>Ethical Hacking & Pen Testing</h3>
+                        <p>Self-study (Active Lab)</p>
+                    </div>
+                    <div class="cert-card glass-panel completed">
+                        <div class="cert-status">Completed</div>
+                        <h3>Wazuh SIEM Administration</h3>
+                        <p>Self-study (Home Lab)</p>
+                    </div>
+                    <div class="cert-card glass-panel completed">
+                        <div class="cert-status">Completed</div>
+                        <h3>Web Development</h3>
+                        <p>Aptech</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title"><span class="neon-text">07.</span> Contact_Sys</h2>
+                <div class="contact-wrapper glass-panel">
+                    <div class="contact-info">
+                        <h3>Let's Connect</h3>
+                        <p>I am actively seeking opportunities as a Cybersecurity Analyst or Penetration Tester. My inbox is always open.</p>
+                        <div class="contact-links">
+                            <a href="mailto:work.shoaib.khan93@gmail.com" target="_blank"><i class="fas fa-envelope"></i> work.shoaib.khan93@gmail.com</a>
+                            <a href="tel:03179490137"><i class="fas fa-phone"></i> 0317-9490137</a>
+                            <a href="https://linkedin.com/in/shoaib-khan-954a08321" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn Profile</a>
+                            <p><i class="fas fa-map-marker-alt"></i> Shershah, Karachi</p>
+                        </div>
+                    </div>
+                    <div class="contact-form-container">
+                        <form class="contact-form" action="https://formspree.io/f/your_form_id" method="POST">
+                            <div class="input-group">
+                                <input type="text" name="name" required placeholder="Name">
+                            </div>
+                            <div class="input-group">
+                                <input type="email" name="email" required placeholder="Email">
+                            </div>
+                            <div class="input-group">
+                                <textarea name="message" rows="5" required placeholder="Message Payload..."></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary w-100">Send_Request()</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Shoaib Khan. Designed for the Cyber Defense.</p>
+            <div class="social-links">
+                <a href="https://linkedin.com/in/shoaib-khan-954a08321" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:work.shoaib.khan93@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
